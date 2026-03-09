@@ -1,0 +1,75 @@
+.bg-container {
+  background-color: #f5d0fe;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container {
+  height: 300px;
+  width: 600px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-text-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.edit-text-heading {
+  font-family: Roboto;
+  color: #000000;
+  font-size: 27px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 0px;
+}
+
+.ip {
+  height: 40px;
+  outline: none;
+  border: 1px solid #cbd2d9;
+  border-radius: 5px;
+  padding-left: 10px;
+  color: #323f4b;
+  width: 300px;
+  font-size: 20px;
+}
+
+.save-btn {
+  height: 40px;
+  width: 90px;
+  background-color: #d946ef;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 5px;
+  border: 0px;
+}
+
+.edit-btn {
+  height: 40px;
+  width: 90px;
+  background-color: #d946ef;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 5px;
+  border: 0px;
+}
+
+.editable-text{
+  font-size: 20px;
+  min-width: 200px;
+}

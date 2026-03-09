@@ -1,6 +1,3 @@
-The goal of this coding exam is to quickly get you off the ground with **Conditional Rendering**.
-
-
 ### Refer to the image below:
 
 <br/>
@@ -32,33 +29,18 @@ The goal of this coding exam is to quickly get you off the ground with **Conditi
 ### Completion Instructions
 
 <details>
-<summary>Functionality to be added</summary>
+<summary>Functionalities</summary>
 <br/>
 
-The app must have the following functionalities
+The app has the following functionalities
 
-- Initially, the user should see the input element and the`Save` button.
+- Initially, the user views the input element and the`Save` button.
 - When the text is provided in the input element and the `Save` button is clicked
   - The text should be displayed in the paragraph instead of the input element.
   - The `Edit` button should be displayed.
 - When the text is saved and the `Edit` button is clicked
   - The input element should be displayed with the value as text content of the HTML paragraph element.
   - The `Save` button should be displayed.
-
-</details>
-
-
-
-### Important Note
-
-<details>
-<summary>Click to view</summary>
-
-<br/>
-
-**The following instructions are required for the tests to pass**
-
-- Use `styledComponents` for styling the elements
 
 </details>
 
@@ -86,9 +68,3 @@ The app must have the following functionalities
 - Roboto
 
 </details>
-
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-
